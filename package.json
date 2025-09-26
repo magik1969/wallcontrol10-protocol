@@ -1,0 +1,18 @@
+{
+  "name": "wallcontrol10-protocol",
+  "version": "1.0.0",
+  "description": "Encode and decode Datapath WallControl 10 command line interface.",
+  "license": "ISC",
+  "author":{
+        "name": "Mariusz Czernik <mariusz@infotechnika.pl>"
+    },
+  "keywords": ["wall", "wallcontrol10", "control", "wc10", "Datapath"],
+  "bugs": {
+        "email": "control@infotechnika.pl"
+    },
+  "type": "commonjs",
+  "main": "wc10cli.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
